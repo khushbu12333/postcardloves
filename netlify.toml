@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  VITE_SHARE_BASE_URL = "https://postcardsloves.netlify.app"
+
+# Single-page app: send all paths to index.html.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
